@@ -1,0 +1,22 @@
+{
+  "name": "npmgit",
+  "version": "1.0.0",
+  "description": "Testing how to publish NodeJS package with Git",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://mhrrt:ghp_abcd1234XYZ7890@github.com/mhrrt/npmGit.git"
+  },
+  "keywords": [
+    "PackageCreation"
+  ],
+  "author": "Manish Trivedi",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mhrrt/npmGit/issues"
+  },
+  "homepage": "https://github.com/mhrrt/npmGit#readme"
+}
